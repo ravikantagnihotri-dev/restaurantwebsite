@@ -1,0 +1,1419 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rewa Riyasat Restaurant — Authentic Indian Cuisine</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/128/948/948149.png"
+    />
+  </head>
+  <body>
+    <nav id="nav">
+      <div class="logo">
+        <span class="logo-icon">🍛</span>
+        <span class="l1">Rewa</span>&nbsp;<span class="l2">Riyasat</span
+        >&nbsp;<span class="l3">Restaurant</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#reserve" class="btn-nav">Reserve</a></li>
+      </ul>
+      <button class="hamburger" id="ham" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mob-menu" id="mob">
+      <a href="#home" onclick="closeMenu()">🏠 Home</a>
+      <a href="#about" onclick="closeMenu()">✨ About</a>
+      <a href="#menu" onclick="closeMenu()">🍛 Menu</a>
+      <a href="#gallery" onclick="closeMenu()">🖼️ Gallery</a>
+      <a href="#reviews" onclick="closeMenu()">⭐ Reviews</a>
+      <a href="#reserve" onclick="closeMenu()">📅 Reserve</a>
+    </div>
+
+    <!-- HERO -->
+    <section id="home">
+      <div class="hero-bg"></div>
+      <div class="bg-emoji" style="top: 10%; left: 5%">🍛</div>
+      <div class="bg-emoji" style="top: 18%; right: 7%; animation-delay: 2s">
+        🌶️
+      </div>
+      <div
+        class="bg-emoji"
+        style="bottom: 20%; left: 8%; animation-delay: 3.5s"
+      >
+        🫓
+      </div>
+      <div
+        class="bg-emoji"
+        style="bottom: 28%; right: 5%; animation-delay: 1.5s"
+      >
+        🥘
+      </div>
+      <div class="hero-badge">👑 Rewa's Finest Royal Dining · Est. 2010 👑</div>
+      <h1 class="hero-title">
+        The <span class="gold">Riyasat</span> of<br /><span class="saffron"
+          >Indian</span
+        >
+        Flavours
+      </h1>
+      <p class="hero-sub">
+        Experience the royal richness of Indian cuisine — aromatic biryanis,<br />sizzling
+        tandoori &amp; Mughlai delicacies, crafted with love &amp; tradition.
+      </p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-gold">🍛 Explore Menu</a>
+        <a href="#reserve" class="btn-outline">📅 Book a Table</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="num">15+</div>
+          <div class="lbl">Years</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">100+</div>
+          <div class="lbl">Dishes</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">50K+</div>
+          <div class="lbl">Happy Guests</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">4.9⭐</div>
+          <div class="lbl">Rating</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="visual-box">
+            <span class="visual-main">👨‍🍳</span>
+            <div class="visual-row">🌶️ 🫒 🌿 🧄 🍋 🫚</div>
+            <div class="exp-badge"><b>15</b>Years of Taste</div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <span class="sec-tag">✦ Our Story</span>
+          <h2>
+            Bringing the <span class="saffron">Royal Taste of Rewa</span> to
+            Every Table
+          </h2>
+          <p>
+            Founded in 2010, Rewa Riyasat Restaurant was born from a passion to
+            serve authentic Indian cuisine with the warmth and royal hospitality
+            that the heritage city of Rewa is known for. Every spice is
+            hand-picked, every recipe is time-honoured.
+          </p>
+          <p>
+            From the smoky tandoor to the bubbling kadhai, our kitchen is a
+            symphony of flavours — each dish a celebration of India's rich
+            culinary heritage, carrying the soul of Rewa in every bite.
+          </p>
+          <div class="feats">
+            <div class="feat"><span>🌿</span> Fresh Local Ingredients</div>
+            <div class="feat"><span>🏆</span> Award-Winning Chef</div>
+            <div class="feat"><span>🌶️</span> Authentic Indian Spices</div>
+            <div class="feat"><span>🍽️</span> Royal Family Dining</div>
+          </div>
+          <div class="chef-strip">
+            <div class="chef-avatar">👨‍🍳</div>
+            <div>
+              <div class="chef-name">Ravikant Agnihotri & Ayush Tiwari</div>
+              <div class="chef-role">FOUNDER &amp; HEAD CHEF</div>
+              <div class="chef-quote">
+                "Food is not just nourishment — it is the royal heritage of our
+                culture, served with love."
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+      <div class="sec-header reveal">
+        <span class="sec-tag">✦ Culinary Treasures ✦</span>
+        <h2 class="sec-title">
+          Our <span class="saffron">Signature</span> Menu
+        </h2>
+        <div class="divider"></div>
+        <p class="sec-desc">
+          Each dish is a journey through India's rich culinary heritage, made
+          with authentic spices &amp; love.
+        </p>
+      </div>
+      <div class="menu-tabs reveal" id="menuTabs"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="sec-header reveal">
+        <span class="sec-tag">✦ Visual Feast ✦</span>
+        <h2 class="sec-title">
+          A Feast for the <span class="saffron">Eyes</span>
+        </h2>
+        <div class="divider"></div>
+        <p class="sec-desc">
+          Every dish at Rewa Riyasat is a visual masterpiece — captured straight
+          from our royal kitchen.
+        </p>
+      </div>
+      <div class="gallery-grid reveal" id="galleryGrid"></div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews">
+      <div class="sec-header reveal">
+        <span class="sec-tag">✦ Guest Experiences ✦</span>
+        <h2 class="sec-title">
+          What Our <span class="saffron">Guests</span> Say
+        </h2>
+        <div class="divider"></div>
+      </div>
+      <div class="slider-wrap reveal">
+        <div id="reviewTrack"></div>
+        <div class="slider-ctrl">
+          <button class="sBtn" onclick="moveRev(-1)">‹</button>
+          <div class="dots" id="dots"></div>
+          <button class="sBtn" onclick="moveRev(1)">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVE -->
+    <section id="reserve">
+      <div class="sec-header reveal">
+        <span class="sec-tag">✦ Book Your Table ✦</span>
+        <h2 class="sec-title">
+          Make a <span class="saffron">Reservation</span>
+        </h2>
+        <div class="divider"></div>
+      </div>
+      <div class="res-wrap">
+        <div class="res-info reveal">
+          <h3>🏛️ Visit Us</h3>
+          <div class="res-detail">
+            <div class="di">📍</div>
+            <div>
+              <div class="dlabel">Address</div>
+              <div class="dval">
+                Amahiya Road, Rewa, Madhya Pradesh, India 486001
+              </div>
+            </div>
+          </div>
+          <div class="res-detail">
+            <div class="di">🕐</div>
+            <div>
+              <div class="dlabel">Hours</div>
+              <div class="dval">Everyday: 10:00 AM – 10:00 PM</div>
+            </div>
+          </div>
+          <div class="res-detail">
+            <div class="di">📞</div>
+            <div>
+              <div class="dlabel">Phone</div>
+              <div class="dval">+91 6268540905</div>
+            </div>
+          </div>
+          <div class="res-detail">
+            <div class="di">📧</div>
+            <div>
+              <div class="dlabel">Email</div>
+              <div class="dval">rewariyasat@gmail.com</div>
+            </div>
+          </div>
+          <div class="res-detail">
+            <div class="di">🎉</div>
+            <div>
+              <div class="dlabel">Private Events</div>
+              <div class="dval">
+                Birthdays, anniversaries, kitty parties &amp; corporate dinners
+                available.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="res-form-box reveal">
+          <div id="theForm">
+            <div class="frow">
+              <div class="fg">
+                <label>First Name</label><input id="fn" placeholder="Ravi" />
+              </div>
+              <div class="fg">
+                <label>Last Name</label
+                ><input id="ln" placeholder="Agnihotri" />
+              </div>
+            </div>
+            <div class="frow">
+              <div class="fg">
+                <label>Email</label
+                ><input id="em" type="email" placeholder="ravi@example.com" />
+              </div>
+              <div class="fg">
+                <label>Phone</label
+                ><input id="ph" type="tel" placeholder="+91 98765 43210" />
+              </div>
+            </div>
+            <div class="frow">
+              <div class="fg">
+                <label>Date</label><input id="dt" type="date" />
+              </div>
+              <div class="fg">
+                <label>Time</label
+                ><select id="tm">
+                  <option value="">Select Time</option>
+                  <option>10:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>1:00 PM</option>
+                  <option>6:00 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>9:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="frow">
+              <div class="fg">
+                <label>Guests</label
+                ><select id="gs">
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5 Guests</option>
+                  <option>6 Guests</option>
+                  <option>7-10 Guests</option>
+                  <option>10+ (Call Us)</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label>Occasion</label
+                ><select id="oc">
+                  <option value="">Select</option>
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Business Dinner</option>
+                  <option>Family Gathering</option>
+                  <option>Date Night</option>
+                  <option>Kitty Party</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="fg">
+              <label>Special Requests</label
+              ><textarea
+                id="sr"
+                placeholder="Dietary restrictions, Jain food, seating preference…"
+              ></textarea>
+            </div>
+            <button class="submit-btn" onclick="submitForm()">
+              🙏 Confirm Reservation
+            </button>
+          </div>
+          <div class="success-box" id="successBox">
+            <span class="sico">🎉</span>
+            <h3>Reservation Confirmed!</h3>
+            <p>
+              Dhanyavaad! We'll send a confirmation to your email shortly. We
+              look forward to welcoming you at Rewa Riyasat!
+            </p>
+            <br /><button
+              class="btn-gold"
+              onclick="resetForm()"
+              style="border: none; cursor: pointer"
+            >
+              Make Another Booking
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="tricolor"></div>
+      <div class="foot-logo">
+        <span>🍛</span> <span class="l1">Rewa</span>
+        <span class="l2">Riyasat</span> <span class="l3">Restaurant</span>
+      </div>
+      <p class="foot-tag">
+        Royal Indian Flavours · Served with Love &amp; Pride 🙏
+      </p>
+      <div class="foot-links">
+        <a href="#home">Home</a><a href="#about">About</a
+        ><a href="#menu">Menu</a><a href="#gallery">Gallery</a
+        ><a href="#reviews">Reviews</a><a href="#reserve">Reserve</a>
+      </div>
+      <div class="foot-socials">
+        <a class="soc">📘</a><a class="soc">📸</a><a class="soc">🐦</a
+        ><a class="soc">▶️</a><a class="soc">📌</a>
+      </div>
+      <div class="foot-copy">
+        © 2026 Rewa Riyasat Restaurant · Amahiya Road, Rewa, MP · All rights
+        reserved · Made with raviagnihotridev❤️ in India
+      </div>
+    </footer>
+
+    <!-- ═══ AI CHAT WIDGET ═══ -->
+    <button
+      id="aiChatBtn"
+      onclick="toggleChat()"
+      aria-label="Open AI Assistant"
+    >
+      <span class="chat-icon" id="chatIcon">🤖</span>
+      <div class="notif-badge" id="notifBadge">1</div>
+    </button>
+
+    <div id="aiChatWindow">
+      <div class="chat-header">
+        <div class="chat-header-avatar">
+          🤖
+          <div class="online-dot"></div>
+        </div>
+        <div class="chat-header-info">
+          <div class="chat-name">Riyasat AI Assistant</div>
+          <div class="chat-status">
+            <span>●</span> Online • Replies instantly
+          </div>
+        </div>
+        <div class="chat-header-powered"><b>✦ AI</b>Powered</div>
+        <button class="chat-close" onclick="toggleChat()">✕</button>
+      </div>
+
+      <div class="chat-messages" id="chatMessages"></div>
+
+      <div class="quick-replies" id="quickReplies">
+        <button class="qr-btn" onclick="sendQuick('📋 Show me the menu')">
+          📋 Menu
+        </button>
+        <button class="qr-btn" onclick="sendQuick('📅 I want to book a table')">
+          📅 Book Table
+        </button>
+        <button class="qr-btn" onclick="sendQuick('🕐 What are your timings?')">
+          🕐 Timings
+        </button>
+        <button class="qr-btn" onclick="sendQuick('⭐ Best dishes to try?')">
+          ⭐ Best Dishes
+        </button>
+        <button class="qr-btn" onclick="sendQuick('📍 Where are you located?')">
+          📍 Location
+        </button>
+        <button
+          class="qr-btn"
+          onclick="sendQuick('💰 What is the price range?')"
+        >
+          💰 Pricing
+        </button>
+      </div>
+
+      <div class="chat-input-area">
+        <textarea
+          id="chatInput"
+          rows="1"
+          placeholder="Ask me anything about Rewa Riyasat…"
+          onkeydown="handleKey(event)"
+          oninput="autoGrow(this)"
+        ></textarea>
+        <button id="chatSendBtn" onclick="sendMessage()">➤</button>
+      </div>
+      <div class="chat-footer-note">
+        🔒 AI-powered by Rewa Riyasat · Your data is private
+      </div>
+    </div>
+
+    <script>
+      /* ─── MENU DATA ─── */
+      const MENU = [
+        {
+          e: "🥟",
+          name: "Samosa (2 pcs)",
+          desc: "Crispy golden pastry with spiced potatoes & peas",
+          price: "₹60",
+          tags: ["veg", "popular"],
+          cat: "starters",
+        },
+        {
+          e: "🧀",
+          name: "Paneer Tikka",
+          desc: "Tandoor-grilled cottage cheese in yoghurt marinade",
+          price: "₹220",
+          tags: ["veg", "chef"],
+          cat: "starters",
+        },
+        {
+          e: "🍗",
+          name: "Chicken Tikka",
+          desc: "Smoky tandoori chicken in red spice paste",
+          price: "₹280",
+          tags: ["popular"],
+          cat: "starters",
+        },
+        {
+          e: "🥔",
+          name: "Aloo Tikki Chaat",
+          desc: "Crispy potato patties with chutneys & sev",
+          price: "₹80",
+          tags: ["veg"],
+          cat: "starters",
+        },
+        {
+          e: "🧅",
+          name: "Onion Bhaji",
+          desc: "Crispy onion fritters with green chilli & coriander",
+          price: "₹70",
+          tags: ["veg"],
+          cat: "starters",
+        },
+        {
+          e: "🫓",
+          name: "Dahi Puri",
+          desc: "Puris with yoghurt, tamarind chutney & pomegranate",
+          price: "₹90",
+          tags: ["veg", "popular"],
+          cat: "starters",
+        },
+        {
+          e: "🍢",
+          name: "Seekh Kebab",
+          desc: "Minced lamb skewers grilled in tandoor",
+          price: "₹300",
+          tags: ["chef"],
+          cat: "starters",
+        },
+        {
+          e: "🥗",
+          name: "Papdi Chaat",
+          desc: "Crispy wafers with chickpeas, yoghurt & tamarind",
+          price: "₹85",
+          tags: ["veg"],
+          cat: "starters",
+        },
+        {
+          e: "🍛",
+          name: "Paneer Butter Masala",
+          desc: "Cottage cheese in rich tomato-butter-cashew gravy",
+          price: "₹260",
+          tags: ["veg", "popular"],
+          cat: "veg",
+        },
+        {
+          e: "🥘",
+          name: "Dal Makhani",
+          desc: "Slow-cooked black lentils with butter & cream",
+          price: "₹220",
+          tags: ["veg", "chef"],
+          cat: "veg",
+        },
+        {
+          e: "🥬",
+          name: "Palak Paneer",
+          desc: "Cottage cheese in creamy spinach & garlic gravy",
+          price: "₹240",
+          tags: ["veg"],
+          cat: "veg",
+        },
+        {
+          e: "🍛",
+          name: "Chole Bhature",
+          desc: "Spicy chickpea curry with fluffy deep-fried bread",
+          price: "₹160",
+          tags: ["veg", "popular"],
+          cat: "veg",
+        },
+        {
+          e: "🧆",
+          name: "Malai Kofta",
+          desc: "Paneer-potato balls in creamy cashew gravy",
+          price: "₹270",
+          tags: ["veg", "chef"],
+          cat: "veg",
+        },
+        {
+          e: "🍆",
+          name: "Baingan Bharta",
+          desc: "Smoky roasted eggplant with onions & tomatoes",
+          price: "₹180",
+          tags: ["veg"],
+          cat: "veg",
+        },
+        {
+          e: "🍛",
+          name: "Shahi Paneer",
+          desc: "Paneer in royal Mughlai gravy with cream & saffron",
+          price: "₹280",
+          tags: ["veg", "new"],
+          cat: "veg",
+        },
+        {
+          e: "🍗",
+          name: "Butter Chicken",
+          desc: "Tandoori chicken in iconic tomato-butter-cream sauce",
+          price: "₹320",
+          tags: ["popular", "chef"],
+          cat: "nonveg",
+        },
+        {
+          e: "🍖",
+          name: "Mutton Rogan Josh",
+          desc: "Slow-braised lamb in Kashmiri spice & onion gravy",
+          price: "₹380",
+          tags: ["chef", "spicy"],
+          cat: "nonveg",
+        },
+        {
+          e: "🐟",
+          name: "Fish Curry",
+          desc: "Fresh river fish in mustard & turmeric coconut gravy",
+          price: "₹300",
+          tags: ["popular"],
+          cat: "nonveg",
+        },
+        {
+          e: "🍗",
+          name: "Chicken Kadhai",
+          desc: "Chicken with bell peppers in freshly ground masala",
+          price: "₹290",
+          tags: ["spicy", "popular"],
+          cat: "nonveg",
+        },
+        {
+          e: "🦐",
+          name: "Prawn Masala",
+          desc: "Juicy prawns in coconut & curry leaf gravy",
+          price: "₹380",
+          tags: ["new", "spicy"],
+          cat: "nonveg",
+        },
+        {
+          e: "🍚",
+          name: "Chicken Biryani",
+          desc: "Fragrant basmati with spiced chicken & saffron",
+          price: "₹280",
+          tags: ["popular", "chef"],
+          cat: "biryani",
+        },
+        {
+          e: "🍚",
+          name: "Mutton Biryani",
+          desc: "Dum-cooked basmati with tender mutton & whole spices",
+          price: "₹350",
+          tags: ["chef", "popular"],
+          cat: "biryani",
+        },
+        {
+          e: "🍚",
+          name: "Veg Biryani",
+          desc: "Aromatic basmati with seasonal vegetables & saffron",
+          price: "₹200",
+          tags: ["veg", "popular"],
+          cat: "biryani",
+        },
+        {
+          e: "🍚",
+          name: "Hyderabadi Dum Biryani",
+          desc: "Authentic slow-cooked Hyderabadi style with raita",
+          price: "₹320",
+          tags: ["chef", "spicy"],
+          cat: "biryani",
+        },
+        {
+          e: "🫓",
+          name: "Butter Naan",
+          desc: "Soft leavened bread brushed with melted butter",
+          price: "₹50",
+          tags: ["veg", "popular"],
+          cat: "breads",
+        },
+        {
+          e: "🧄",
+          name: "Garlic Naan",
+          desc: "Naan with roasted garlic, butter & coriander",
+          price: "₹60",
+          tags: ["veg", "popular"],
+          cat: "breads",
+        },
+        {
+          e: "🫓",
+          name: "Tandoori Roti",
+          desc: "Whole wheat flatbread baked crisp in tandoor",
+          price: "₹30",
+          tags: ["veg"],
+          cat: "breads",
+        },
+        {
+          e: "🫓",
+          name: "Laccha Paratha",
+          desc: "Flaky layered wheat bread with ghee",
+          price: "₹50",
+          tags: ["veg"],
+          cat: "breads",
+        },
+        {
+          e: "🍮",
+          name: "Gulab Jamun (2 pcs)",
+          desc: "Milk dumplings in warm rose-cardamom syrup",
+          price: "₹80",
+          tags: ["veg", "popular"],
+          cat: "desserts",
+        },
+        {
+          e: "⚪",
+          name: "Rasgulla (2 pcs)",
+          desc: "Spongy cottage cheese balls in sugar syrup",
+          price: "₹70",
+          tags: ["veg", "popular"],
+          cat: "desserts",
+        },
+        {
+          e: "🍚",
+          name: "Kheer",
+          desc: "Creamy rice pudding with cardamom, saffron & nuts",
+          price: "₹90",
+          tags: ["veg", "chef"],
+          cat: "desserts",
+        },
+        {
+          e: "🥕",
+          name: "Gajar Ka Halwa",
+          desc: "Slow-cooked carrot pudding with ghee & nuts",
+          price: "₹100",
+          tags: ["veg", "chef"],
+          cat: "desserts",
+        },
+        {
+          e: "🍦",
+          name: "Kulfi Falooda",
+          desc: "Dense Indian ice cream with vermicelli & rose syrup",
+          price: "₹110",
+          tags: ["veg", "popular"],
+          cat: "desserts",
+        },
+        {
+          e: "☕",
+          name: "Masala Chai",
+          desc: "Authentic spiced tea with ginger & cardamom",
+          price: "₹30",
+          tags: ["veg", "popular"],
+          cat: "drinks",
+        },
+        {
+          e: "🥛",
+          name: "Sweet Lassi",
+          desc: "Thick yoghurt drink with sugar & cardamom",
+          price: "₹60",
+          tags: ["veg", "popular"],
+          cat: "drinks",
+        },
+        {
+          e: "🥭",
+          name: "Mango Lassi",
+          desc: "Rich lassi blended with Alphonso mango pulp",
+          price: "₹80",
+          tags: ["veg", "popular"],
+          cat: "drinks",
+        },
+        {
+          e: "🌸",
+          name: "Thandai",
+          desc: "Chilled milk with almonds, rose & saffron",
+          price: "₹90",
+          tags: ["veg", "chef"],
+          cat: "drinks",
+        },
+      ];
+
+      const CATS = [
+        { id: "all", label: "🍽️ All" },
+        { id: "starters", label: "🥟 Starters" },
+        { id: "veg", label: "🥬 Veg Main" },
+        { id: "nonveg", label: "🍗 Non-Veg" },
+        { id: "biryani", label: "🍚 Biryani & Rice" },
+        { id: "breads", label: "🫓 Breads" },
+        { id: "desserts", label: "🍮 Desserts" },
+        { id: "drinks", label: "☕ Drinks" },
+      ];
+
+      const GALLERY = [
+        {
+          img: "https://nickskitchen.com/wp-content/uploads/2025/08/NK_Butter-Ckn_1-500x500.jpg",
+          cap: "Butter Chicken",
+          icon: "🍛",
+          cls: "big",
+          feature: "Chef's Signature",
+        },
+        {
+          img: "https://www.cubesnjuliennes.com/wp-content/uploads/2020/08/Best-Mutton-Keema-Samosa-Recipe-1.jpg",
+          cap: "Golden Samosas",
+          icon: "🥟",
+          cls: "",
+        },
+        {
+          img: "https://www.shutterstock.com/image-photo/traditional-chicken-biryani-served-brass-600nw-2622739739.jpg",
+          cap: "Dum Biryani",
+          icon: "🍚",
+          cls: "",
+        },
+        {
+          img: "https://cdn.uengage.io/uploads/28289/image-2J0CAG-1722335480.jpg",
+          cap: "Tandoori Naan",
+          icon: "🫓",
+          cls: "tall",
+        },
+        {
+          img: "https://sharethespice.com/wp-content/uploads/2024/02/Paneer-Tikka-Featured-500x500.jpg",
+          cap: "Paneer Tikka",
+          icon: "🧀",
+          cls: "",
+        },
+        {
+          img: "https://thefamiliarkitchen.com/wp-content/uploads/2019/02/img_5331-1.jpg",
+          cap: "Gulab Jamun",
+          icon: "🍮",
+          cls: "",
+        },
+        {
+          img: "https://thumbs.dreamstime.com/b/assortment-vibrant-spices-fresh-herbs-dark-wooden-surface-collection-spread-out-there-bowls-filled-different-329512183.jpg",
+          cap: "Spice Collection",
+          icon: "🌶️",
+          cls: "wide",
+        },
+        {
+          img: "https://www.livingchirpy.com/wp-content/uploads/2025/07/masalachairecipe.01.jpg",
+          cap: "Masala Chai",
+          icon: "☕",
+          cls: "",
+        },
+        {
+          img: "https://sinfullyspicy.com/wp-content/uploads/2015/03/1200-by-1200-images-1.jpg",
+          cap: "Dal Makhani",
+          icon: "🥘",
+          cls: "",
+        },
+      ];
+
+      const REVIEWS = [
+        {
+          text: "Rewa Riyasat is hands down the best restaurant in Rewa! The Butter Chicken is so creamy and flavorful — it melts in your mouth. The ambience is warm and the staff is incredibly welcoming.",
+          stars: 5,
+          name: "Sakshi Mishra",
+          date: "February 2026",
+          avatar: "👩",
+        },
+        {
+          text: "I've been coming here for years and it never disappoints. The Mutton Biryani is perfectly cooked — every grain of rice is flavoured. The Seekh Kebab is out of this world! Best dining in MP.",
+          stars: 5,
+          name: "Ayush Tiwari",
+          date: "January 2026",
+          avatar: "👨",
+        },
+        {
+          text: "Celebrated my wife's birthday here and the team made it so special! Paneer Butter Masala, Garlic Naan, and Gulab Jamun were all 10/10. The royal hospitality is unmatched!",
+          stars: 5,
+          name: "Ambuj Tripathi",
+          date: "December 2025",
+          avatar: "👨‍🦱",
+        },
+        {
+          text: "As a foodie, Rewa Riyasat is among the very best I've tried. The Hyderabadi Biryani and Prawn Masala are exceptional. Authentic taste, perfect spice levels, and a regal atmosphere!",
+          stars: 5,
+          name: "Ankur Shrivastava",
+          date: "January 2026",
+          avatar: "🧑‍💼",
+        },
+        {
+          text: "The Chole Bhature here is just like my grandmother used to make — pure nostalgia! Masala Chai is perfect after a heavy meal. Prices are reasonable and portions are very generous!",
+          stars: 5,
+          name: "Priya Pandey",
+          date: "November 2025",
+          avatar: "👩‍🦱",
+        },
+        {
+          text: "Took my office team for dinner and everyone was blown away! From Tandoori starters to Dal Makhani to Kulfi Falooda — everything was perfect. Ravikant sir personally checked on us!",
+          stars: 5,
+          name: "Vikram Singh Chauhan",
+          date: "March 2026",
+          avatar: "👨",
+        },
+      ];
+
+      /* ─── RENDER MENU ─── */
+      let activeCat = "all";
+      const tabsEl = document.getElementById("menuTabs");
+      const gridEl = document.getElementById("menuGrid");
+      function renderTabs() {
+        tabsEl.innerHTML = CATS.map(
+          (c) =>
+            `<button class="mtab${c.id === activeCat ? " active" : ""}" onclick="filterMenu('${c.id}')">${c.label}</button>`,
+        ).join("");
+      }
+      function renderMenu() {
+        const items =
+          activeCat === "all" ? MENU : MENU.filter((m) => m.cat === activeCat);
+        gridEl.innerHTML = items
+          .map(
+            (m, i) => `
+    <div class="menu-card" style="animation-delay:${i * 25}ms">
+      <div class="card-emoji">${m.e}</div>
+      <div class="card-body">
+        <div class="card-top"><span class="card-name">${m.name}</span><span class="card-price">${m.price}</span></div>
+        <div class="card-desc">${m.desc}</div>
+        <div class="card-tags">${m.tags.map((t) => `<span class="ctag${t === "spicy" ? " spicy" : t === "veg" ? " veg" : t === "new" ? " new" : " def"}">${t === "chef" ? "👨‍🍳 Chef Special" : t === "popular" ? "🔥 Popular" : t === "veg" ? "🌿 Veg" : t === "spicy" ? "🌶️ Spicy" : t === "new" ? "✨ New" : t}</span>`).join("")}</div>
+      </div>
+    </div>`,
+          )
+          .join("");
+      }
+      function filterMenu(cat) {
+        activeCat = cat;
+        renderTabs();
+        renderMenu();
+      }
+      renderTabs();
+      renderMenu();
+
+      /* ─── RENDER GALLERY ─── */
+      const galEl = document.getElementById("galleryGrid");
+      galEl.innerHTML = GALLERY.map(
+        (g) => `
+  <div class="g-item ${g.cls}">
+    <div class="g-shimmer" id="sh_${g.cap.replace(/\s/g, "_")}"></div>
+    <img src="${g.img}" alt="${g.cap}" loading="lazy"
+      onerror="this.style.display='none';document.getElementById('sh_${g.cap.replace(/\s/g, "_")}').style.display='none';this.parentNode.querySelector('.g-fallback').style.display='flex';"
+      onload="document.getElementById('sh_${g.cap.replace(/\s/g, "_")}').style.display='none';">
+    <div class="g-fallback" style="font-size:${g.cls === "big" ? "5rem" : "3rem"}">${g.icon}</div>
+    ${g.feature ? `<div class="g-feature-badge">★ ${g.feature}</div>` : ""}
+    <div class="g-vignette"></div>
+    <div class="g-caption"><span class="g-caption-text">${g.cap}</span><span class="g-caption-icon">${g.icon}</span></div>
+  </div>`,
+      ).join("");
+
+      /* ─── RENDER REVIEWS ─── */
+      let curRev = 0;
+      const trackEl = document.getElementById("reviewTrack");
+      const dotsEl = document.getElementById("dots");
+      function renderReviews() {
+        trackEl.innerHTML = REVIEWS.map(
+          (r, i) => `
+    <div class="rev-card${i === curRev ? " active" : ""}">
+      <div class="big-quote">"</div>
+      <div class="rev-text">${r.text}</div>
+      <div class="stars">${"⭐".repeat(r.stars)}</div>
+      <div class="reviewer"><div class="rev-avatar">${r.avatar}</div><div><div class="rev-name">${r.name}</div><div class="rev-date">${r.date}</div></div></div>
+    </div>`,
+        ).join("");
+        dotsEl.innerHTML = REVIEWS.map(
+          (_, i) =>
+            `<div class="dot${i === curRev ? " active" : ""}" onclick="goRev(${i})"></div>`,
+        ).join("");
+      }
+      function moveRev(d) {
+        curRev = (curRev + d + REVIEWS.length) % REVIEWS.length;
+        renderReviews();
+      }
+      function goRev(i) {
+        curRev = i;
+        renderReviews();
+      }
+      renderReviews();
+      setInterval(() => moveRev(1), 5500);
+
+      /* ─── NAV ─── */
+      function toggleMenu() {
+        document.getElementById("ham").classList.toggle("open");
+        document.getElementById("mob").classList.toggle("open");
+      }
+      function closeMenu() {
+        document.getElementById("ham").classList.remove("open");
+        document.getElementById("mob").classList.remove("open");
+      }
+      window.addEventListener("scroll", () => {
+        document
+          .getElementById("nav")
+          .classList.toggle("scrolled", window.scrollY > 50);
+        const secs = document.querySelectorAll("section");
+        let cur = "";
+        secs.forEach((s) => {
+          if (window.scrollY >= s.offsetTop - 120) cur = s.id;
+        });
+        document.querySelectorAll(".nav-links a").forEach((a) => {
+          a.classList.toggle("active", a.getAttribute("href") === "#" + cur);
+        });
+      });
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add("show");
+          });
+        },
+        { threshold: 0.1 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => obs.observe(el));
+
+      /* ─── RESERVATION ─── */
+      function submitForm() {
+        const fn = document.getElementById("fn").value.trim();
+        const em = document.getElementById("em").value.trim();
+        const dt = document.getElementById("dt").value;
+        const tm = document.getElementById("tm").value;
+        if (!fn || !em || !dt || !tm) {
+          alert("Please fill in Name, Email, Date & Time.");
+          return;
+        }
+        document.getElementById("theForm").style.display = "none";
+        document.getElementById("successBox").style.display = "block";
+      }
+      function resetForm() {
+        document.getElementById("theForm").style.display = "block";
+        document.getElementById("successBox").style.display = "none";
+        ["fn", "ln", "em", "ph", "dt", "sr"].forEach(
+          (id) => (document.getElementById(id).value = ""),
+        );
+      }
+
+      /* ══════════════════════════════════════════════════
+   AI CHAT ENGINE
+══════════════════════════════════════════════════ */
+      let chatOpen = false;
+      let isTyping = false;
+      const msgContainer = document.getElementById("chatMessages");
+
+      const AI_KNOWLEDGE = {
+        greetings: [
+          "hello",
+          "hi",
+          "hey",
+          "namaste",
+          "namaskar",
+          "jai",
+          "good morning",
+          "good evening",
+          "good afternoon",
+          "hola",
+          "salaam",
+          "salam",
+        ],
+        menu: [
+          "menu",
+          "food",
+          "dish",
+          "dishes",
+          "eat",
+          "items",
+          "what do you serve",
+          "what to eat",
+          "food list",
+          "offer",
+          "available",
+        ],
+        starters: [
+          "starter",
+          "starters",
+          "appetizer",
+          "snack",
+          "snacks",
+          "samosa",
+          "tikka",
+          "chaat",
+          "kebab",
+          "bhaji",
+        ],
+        veg: [
+          "veg",
+          "vegetarian",
+          "paneer",
+          "dal",
+          "palak",
+          "chole",
+          "kofta",
+          "baingan",
+          "no meat",
+          "plant",
+        ],
+        nonveg: [
+          "non veg",
+          "nonveg",
+          "chicken",
+          "mutton",
+          "fish",
+          "prawn",
+          "meat",
+          "gosht",
+          "murgh",
+          "lamb",
+        ],
+        biryani: ["biryani", "rice", "dum", "hyderabadi", "pulao", "jeera"],
+        breads: ["bread", "naan", "roti", "paratha", "kulcha", "laccha"],
+        desserts: [
+          "dessert",
+          "sweet",
+          "gulab",
+          "jamun",
+          "rasgulla",
+          "kheer",
+          "halwa",
+          "kulfi",
+          "jalebi",
+          "rasmalai",
+          "ladoo",
+        ],
+        drinks: [
+          "drink",
+          "drinks",
+          "lassi",
+          "chai",
+          "tea",
+          "thandai",
+          "juice",
+          "buttermilk",
+          "chaas",
+          "sharbat",
+          "jaljeera",
+        ],
+        timing: [
+          "time",
+          "timing",
+          "timings",
+          "open",
+          "close",
+          "hours",
+          "when",
+          "schedule",
+          "working hours",
+        ],
+        location: [
+          "location",
+          "address",
+          "where",
+          "directions",
+          "map",
+          "find",
+          "place",
+          "rewa",
+          "amahiya",
+        ],
+        contact: [
+          "contact",
+          "phone",
+          "call",
+          "number",
+          "email",
+          "reach",
+          "whatsapp",
+        ],
+        price: [
+          "price",
+          "cost",
+          "expensive",
+          "cheap",
+          "budget",
+          "affordable",
+          "rate",
+          "pricing",
+          "how much",
+          "rates",
+        ],
+        book: [
+          "book",
+          "reserve",
+          "reservation",
+          "table",
+          "booking",
+          "seats",
+          "seat",
+          "party",
+        ],
+        best: [
+          "best",
+          "recommend",
+          "popular",
+          "must try",
+          "favourite",
+          "special",
+          "top",
+          "signature",
+          "chef",
+        ],
+        chef: ["chef", "cook", "ravikant", "agnihotri", "who makes", "kitchen"],
+        spicy: [
+          "spicy",
+          "mild",
+          "hot",
+          "not spicy",
+          "less spice",
+          "more spice",
+          "chilli",
+        ],
+        jain: [
+          "jain",
+          "no onion",
+          "no garlic",
+          "without onion",
+          "without garlic",
+        ],
+        delivery: [
+          "delivery",
+          "home delivery",
+          "order online",
+          "zomato",
+          "swiggy",
+          "takeaway",
+          "take away",
+          "parcel",
+        ],
+        parking: ["parking", "park", "vehicle"],
+        wifi: ["wifi", "wi-fi", "internet", "network"],
+        events: [
+          "event",
+          "events",
+          "birthday",
+          "anniversary",
+          "party",
+          "celebration",
+          "private",
+          "function",
+          "corporate",
+          "kitty",
+        ],
+        about: [
+          "about",
+          "story",
+          "history",
+          "since",
+          "established",
+          "founded",
+          "old",
+          "years",
+        ],
+        thanks: [
+          "thank",
+          "thanks",
+          "thankyou",
+          "thank you",
+          "shukriya",
+          "dhanyawad",
+          "perfect",
+          "great",
+          "awesome",
+          "wonderful",
+        ],
+        bye: [
+          "bye",
+          "goodbye",
+          "see you",
+          "cya",
+          "later",
+          "take care",
+          "tatata",
+        ],
+      };
+
+      function getTime() {
+        return new Date().toLocaleTimeString([], {
+          hour: "2-digit",
+          minute: "2-digit",
+        });
+      }
+
+      function matchIntent(msg) {
+        const m = msg.toLowerCase();
+        for (const [intent, keywords] of Object.entries(AI_KNOWLEDGE)) {
+          if (keywords.some((k) => m.includes(k))) return intent;
+        }
+        return null;
+      }
+
+      function getMenuSample(cat, count = 4) {
+        const items = (
+          cat === "all" ? MENU : MENU.filter((i) => i.cat === cat)
+        ).slice(0, count);
+        return items
+          .map((i) => `${i.e} <b>${i.name}</b> — ${i.price}`)
+          .join("<br>");
+      }
+
+      function getBotReply(userMsg) {
+        const intent = matchIntent(userMsg);
+        const msg = userMsg.toLowerCase();
+
+        const replies = {
+          greetings: [
+            `🙏 Namaste! Welcome to <b>Rewa Riyasat Restaurant</b>! I'm your AI assistant, here to help you explore our royal Indian cuisine. How may I assist you today?`,
+            `🍛 Jai Hind! Glad you're here! I'm the Riyasat AI — ready to help you with our menu, reservations, or anything else. What can I do for you?`,
+            `👑 Welcome to Rewa Riyasat! I'm here to make your experience even more special. Ask me about our menu, timings, bookings, or our chef's recommendations!`,
+          ],
+          menu: `🍽️ <b>Our Royal Menu includes:</b><br><br>🥟 <b>Starters</b> — Samosa ₹60, Paneer Tikka ₹220, Seekh Kebab ₹300<br>🥬 <b>Veg Mains</b> — Paneer Butter Masala ₹260, Dal Makhani ₹220, Malai Kofta ₹270<br>🍗 <b>Non-Veg</b> — Butter Chicken ₹320, Mutton Rogan Josh ₹380<br>🍚 <b>Biryani</b> — Chicken ₹280, Mutton ₹350, Veg ₹200<br>🫓 <b>Breads</b> — Butter Naan ₹50, Garlic Naan ₹60<br>🍮 <b>Desserts</b> — Gulab Jamun ₹80, Kulfi Falooda ₹110<br><br>Scroll up to explore the full menu section! 🌟`,
+          starters: `🥟 <b>Our Popular Starters:</b><br><br>${getMenuSample("starters", 6)}<br><br>Perfect for sharing as a table! Want to know about any specific dish?`,
+          veg: `🌿 <b>Vegetarian Delights:</b><br><br>${getMenuSample("veg", 6)}<br><br>All our veg dishes use fresh, local ingredients. We also offer <b>Jain options</b> — just ask! 🙏`,
+          nonveg: `🍗 <b>Non-Veg Specials:</b><br><br>${getMenuSample("nonveg", 6)}<br><br>Our chef's personal favourite is the <b>Butter Chicken</b> — cooked in a secret 12-spice blend! 👨‍🍳`,
+          biryani: `🍚 <b>Biryani & Rice:</b><br><br>${getMenuSample("biryani", 5)}<br><br>Our <b>Hyderabadi Dum Biryani</b> is slow-cooked for 3 hours for the deepest flavours. Served with raita & salan! 🤤`,
+          breads: `🫓 <b>Fresh from the Tandoor:</b><br><br>${getMenuSample("breads", 6)}<br><br>Every bread is baked fresh in our traditional clay tandoor. The <b>Garlic Naan</b> pairs beautifully with any curry! 🧄`,
+          desserts: `🍮 <b>Royal Sweets & Desserts:</b><br><br>${getMenuSample("desserts", 6)}<br><br>Don't miss our <b>Gajar Ka Halwa</b> — slow-cooked for 2 hours in pure ghee. Perfect ending to a royal meal! 🥕✨`,
+          drinks: `☕ <b>Beverages & Refreshments:</b><br><br>${getMenuSample("drinks", 6)}<br><br>Our <b>Thandai</b> is a must-try — chilled with almonds, rose petals & saffron. Also try the classic <b>Masala Chai</b> to finish your meal! 🌸`,
+          timing: `🕐 <b>We are open Every Day!</b><br><br>⏰ <b>10:00 AM – 10:00 PM</b><br>7 days a week, 365 days a year 🗓️<br><br>We recommend booking a table for dinner (7–9 PM) as we tend to get full on weekends. Would you like to make a reservation? 😊`,
+          location: `📍 <b>Rewa Riyasat Restaurant</b><br><br>Amahiya Road, Rewa,<br>Madhya Pradesh, India — <b>486001</b><br><br>We are located on the main Amahiya Road, easily accessible from the city centre. Look for our signature saffron signboard! 🏛️`,
+          contact: `📞 <b>Get in Touch:</b><br><br>📱 <b>Phone:</b> +91 6268540905<br>📧 <b>Email:</b> rewariyasat@gmail.com<br>⏰ Call us between 10 AM – 9 PM<br><br>For large group bookings (10+), we recommend calling directly for the best arrangements! 🎉`,
+          price: `💰 <b>Our Price Range:</b><br><br>🥟 Starters: <b>₹60 – ₹300</b><br>🥘 Main Course: <b>₹160 – ₹380</b><br>🍚 Biryani: <b>₹80 – ₹350</b><br>🫓 Breads: <b>₹30 – ₹80</b><br>🍮 Desserts: <b>₹70 – ₹110</b><br>☕ Drinks: <b>₹30 – ₹90</b><br><br>A full meal for 2 typically costs <b>₹600–₹1200</b> — excellent value for the royal experience! 👑`,
+          book: `📅 <b>Reserve Your Table!</b><br><br>To book, simply scroll to our <b>Reservation section</b> and fill in your details, or call us at <b>+91 6268540905</b>.<br><br>We host:<br>🎂 Birthday parties<br>💑 Anniversaries<br>🏢 Corporate dinners<br>🪅 Family functions<br>🎉 Kitty parties<br><br>For 10+ guests, please call us directly for special arrangements! 🙏`,
+          best: `⭐ <b>Chef's Absolute Must-Tries:</b><br><br>🍗 <b>Butter Chicken</b> ₹320 — Our iconic dish since 2010<br>🍚 <b>Mutton Biryani</b> ₹350 — 3-hour dum-cooked perfection<br>🥘 <b>Dal Makhani</b> ₹220 — Slow-cooked overnight<br>🧀 <b>Paneer Tikka</b> ₹220 — Best tandoor starter<br>🍮 <b>Gulab Jamun</b> ₹80 — Dessert of the royals<br>☕ <b>Thandai</b> ₹90 — Refreshing signature drink<br><br>These 6 dishes alone make the visit 100% worth it! 😍`,
+          chef: `👨‍🍳 <b>Meet Chef Ravikant Agnihotri</b><br><br>Our founder and Head Chef has been mastering Indian cuisine for over <b>20 years</b>. Trained in traditional Mughlai, Awadhi, and South Indian cooking.<br><br><i>"Food is not just nourishment — it is the royal heritage of our culture, served with love."</i><br><br>He personally oversees every dish that leaves our kitchen! 🌟`,
+          spicy: `🌶️ <b>Spice Levels at Rewa Riyasat:</b><br><br>We accommodate all spice preferences! When ordering, just tell our staff:<br><br>😌 <b>Mild</b> — Perfect for kids & spice-sensitive guests<br>😋 <b>Medium</b> — Our default, balanced & flavourful<br>🔥 <b>Hot</b> — For spice lovers!<br>🌋 <b>Extra Hot</b> — If you dare! 😄<br><br>Just mention your preference while ordering and our chefs will customise it for you!`,
+          jain: `🙏 <b>Jain Food Available!</b><br><br>We offer Jain-friendly preparations (no onion, no garlic, no root vegetables) for most of our vegetarian dishes.<br><br>Popular Jain options:<br>🧀 Paneer Tikka (Jain style)<br>🍛 Paneer Butter Masala (Jain)<br>🧆 Malai Kofta (Jain)<br>🫓 All breads are Jain-friendly<br><br>Please inform our staff about Jain requirement when ordering! We'll make sure it's prepared with care. 🙏`,
+          delivery: `🛵 <b>Home Delivery & Takeaway:</b><br><br>Yes, we offer:<br>📦 <b>Takeaway/Parcel</b> — Ready in 20–30 mins<br>🛵 <b>Home Delivery</b> — Available on Zomato & Swiggy<br><br>For parcel orders, call us at:<br>📞 <b>+91 6268540905</b><br><br>Or find us on Zomato/Swiggy by searching <b>"Rewa Riyasat"</b>! 🚀`,
+          parking: `🚗 <b>Parking Information:</b><br><br>We have ample parking space available right outside our restaurant on Amahiya Road.<br><br>🏍️ Two-wheelers: Free parking<br>🚗 Four-wheelers: Street parking available<br><br>On weekends & festivals, we recommend arriving early for parking. 🙏`,
+          wifi: `📶 <b>WiFi Available!</b><br><br>Yes, we offer complimentary high-speed WiFi for all our dine-in guests.<br><br>Network: <b>RiyasatGuest</b><br>Ask our staff for the password when you arrive! 😊`,
+          events: `🎉 <b>Private Events & Celebrations!</b><br><br>We specialise in making your occasions memorable:<br><br>🎂 <b>Birthday Parties</b><br>💑 <b>Anniversaries</b><br>🏢 <b>Corporate Dinners</b><br>👨‍👩‍👧‍👦 <b>Family Gatherings</b><br>🪅 <b>Kitty Parties</b><br>🎊 <b>Engagement Ceremonies</b><br><br>We offer custom menus, decoration, and special arrangements. Call us at <b>+91 6268540905</b> to discuss! 🌟`,
+          about: `🏛️ <b>About Rewa Riyasat Restaurant:</b><br><br>Founded in <b>2010</b> by Chef Ravikant Agnihotri, we've been serving authentic royal Indian cuisine for <b>15+ years</b>.<br><br>✨ <b>50,000+</b> happy guests served<br>🏆 Award-winning recipes<br>🌿 100% fresh, local ingredients<br>🌶️ Hand-picked authentic spices<br><br>Our philosophy: <i>Every meal should feel like a royal banquet!</i> 👑`,
+          thanks: [
+            `🙏 Dhanyavaad! It's my pleasure to assist you. Is there anything else I can help with?`,
+            `😊 You're most welcome! We look forward to serving you at Rewa Riyasat. Anything else?`,
+            `🍛 Thank YOU for your kind words! Hope to see you dining with us soon. Anything else I can help with?`,
+          ],
+          bye: [
+            `👋 Khuda Hafiz! We look forward to welcoming you at Rewa Riyasat. See you soon! 🙏`,
+            `🙏 Dhanyavaad for visiting! Hope to serve you a royal meal very soon. Goodbye! 🍛`,
+            `👑 Farewell! Remember — a royal experience awaits you at Rewa Riyasat. Come visit us! 🌟`,
+          ],
+        };
+
+        if (intent && replies[intent]) {
+          const r = replies[intent];
+          return Array.isArray(r) ? r[Math.floor(Math.random() * r.length)] : r;
+        }
+
+        // Fuzzy fallback responses
+        const fallbacks = [
+          `🤔 I didn't quite catch that! I can help you with:<br><br>📋 <b>Menu & prices</b><br>📅 <b>Reservations</b><br>🕐 <b>Timings & location</b><br>⭐ <b>Dish recommendations</b><br>🎉 <b>Special events</b><br><br>What would you like to know? 😊`,
+          `🍛 Hmm, I'm not sure about that! Try asking me about our <b>menu</b>, <b>timings</b>, <b>reservation</b>, or <b>best dishes</b> — I'm great at those! 😄`,
+          `🙏 I'm still learning! For specific queries, please call us at <b>+91 6268540905</b> or email <b>rewariyasat@gmail.com</b>. Meanwhile, can I help with our menu or booking? 🌟`,
+        ];
+        return fallbacks[Math.floor(Math.random() * fallbacks.length)];
+      }
+
+      /* ─── CHAT UI ─── */
+      function toggleChat() {
+        chatOpen = !chatOpen;
+        document
+          .getElementById("aiChatWindow")
+          .classList.toggle("open", chatOpen);
+        document.getElementById("chatIcon").textContent = chatOpen ? "✕" : "🤖";
+        const badge = document.getElementById("notifBadge");
+        if (chatOpen) {
+          badge.style.display = "none";
+          if (msgContainer.children.length === 0) initChat();
+          setTimeout(() => document.getElementById("chatInput").focus(), 400);
+        } else {
+          document.getElementById("chatIcon").textContent = "🤖";
+        }
+      }
+
+      function initChat() {
+        addBotMsg(
+          `🙏 <b>Namaste! Welcome to Rewa Riyasat Restaurant!</b><br><br>I'm your personal AI assistant — powered by the <b>Riyasat AI</b> platform. I can help you with:<br><br>🍛 Menu & recommendations<br>📅 Table reservations<br>🕐 Timings & location<br>💰 Pricing & offers<br>🎉 Special events<br><br>How may I serve you today? 👑`,
+        );
+      }
+
+      function addBotMsg(html) {
+        const div = document.createElement("div");
+        div.className = "msg bot";
+        div.innerHTML = `
+    <div class="msg-avatar">🤖</div>
+    <div>
+      <div class="msg-bubble">${html}</div>
+      <div class="msg-time">${getTime()}</div>
+    </div>`;
+        msgContainer.appendChild(div);
+        scrollChat();
+      }
+
+      function addUserMsg(text) {
+        const div = document.createElement("div");
+        div.className = "msg user";
+        div.innerHTML = `
+    <div>
+      <div class="msg-bubble">${text}</div>
+      <div class="msg-time">${getTime()}</div>
+    </div>
+    <div class="msg-avatar">👤</div>`;
+        msgContainer.appendChild(div);
+        scrollChat();
+      }
+
+      function showTyping() {
+        const div = document.createElement("div");
+        div.className = "msg bot typing-indicator";
+        div.id = "typingMsg";
+        div.innerHTML = `<div class="msg-avatar">🤖</div><div class="typing-dots"><span></span><span></span><span></span></div>`;
+        msgContainer.appendChild(div);
+        scrollChat();
+      }
+
+      function hideTyping() {
+        const t = document.getElementById("typingMsg");
+        if (t) t.remove();
+      }
+
+      function scrollChat() {
+        msgContainer.scrollTop = msgContainer.scrollHeight;
+      }
+
+      function sendMessage() {
+        const input = document.getElementById("chatInput");
+        const text = input.value.trim();
+        if (!text || isTyping) return;
+        input.value = "";
+        input.style.height = "auto";
+        sendQuick(text);
+      }
+
+      function sendQuick(text) {
+        if (isTyping) return;
+        if (msgContainer.children.length === 0) initChat();
+        addUserMsg(text);
+        isTyping = true;
+        document.getElementById("chatSendBtn").disabled = true;
+        const delay = 600 + Math.random() * 800;
+        showTyping();
+        setTimeout(() => {
+          hideTyping();
+          addBotMsg(getBotReply(text));
+          isTyping = false;
+          document.getElementById("chatSendBtn").disabled = false;
+        }, delay);
+      }
+
+      function handleKey(e) {
+        if (e.key === "Enter" && !e.shiftKey) {
+          e.preventDefault();
+          sendMessage();
+        }
+      }
+
+      function autoGrow(el) {
+        el.style.height = "auto";
+        el.style.height = Math.min(el.scrollHeight, 90) + "px";
+      }
+
+      // Show notif badge after 3s if chat not opened
+      setTimeout(() => {
+        if (!chatOpen) {
+          const b = document.getElementById("notifBadge");
+          b.style.display = "flex";
+          b.textContent = "1";
+        }
+      }, 3000);
+    </script>
+  </body>
+</html>
